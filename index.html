@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PAKAR GAMES HD - katalog game Android, PSP, dan PS2.">
+<title>PAKAR GAMES HD — Game Center</title>
+<style>
+:root{--bg:#090d13;--panel:#111923;--panel2:#172230;--line:#263548;--text:#f3f6fb;--muted:#9eacbd;--accent:#79aaff;--accent2:#a6c8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#1c2b42 0,transparent 45%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:5;background:#090d13eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.4px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#9fc4ff,#426ca9);display:grid;place-items:center;color:#08111e;font-weight:950}.nav small{color:var(--muted);font-weight:500}.navlinks{display:flex;gap:18px;color:var(--muted);font-size:13px}
+.hero{padding:58px 0 34px}.eyebrow{color:var(--accent2);font-size:12px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(32px,6vw,58px);line-height:1.05;max-width:720px;margin:12px 0}.hero p{max-width:600px;color:var(--muted);margin:14px 0 24px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:11px;padding:11px 16px;font-weight:750;font-size:13px}.btn.primary{background:var(--accent);color:#07111e;border-color:var(--accent)}
+.searchbar{display:flex;gap:10px;margin:18px 0 14px}.searchbar input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 15px;color:var(--text);outline:none}.searchbar input:focus{border-color:var(--accent)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 14px}.section-head h2{font-size:21px;margin:0}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}.filter{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:8px 13px;border-radius:999px;font-size:12px;cursor:pointer}.filter.active{background:#203653;color:#dceaff;border-color:#5079ad}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-bottom:46px}.card{background:linear-gradient(160deg,#151f2c,#0f151e);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0}.art{height:145px;background:linear-gradient(135deg,#263e5c,#111923 70%);display:flex;align-items:end;padding:14px;position:relative}.art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080d14a8,transparent 75%)}.art span{z-index:1;font-size:12px;letter-spacing:1.5px;color:#d7e6ff;font-weight:850}.cardbody{padding:14px}.card h3{margin:0 0 5px;font-size:16px}.meta{color:var(--muted);font-size:12px}.desc{color:#c1ccda;font-size:13px;min-height:40px;margin:10px 0}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:11px;color:#c5d9f5;background:#20334b;border-radius:7px;padding:5px 8px}.install{font-size:12px;font-weight:800;color:#091421;background:var(--accent);padding:8px 11px;border-radius:9px}
+.empty{display:none;color:var(--muted);padding:26px;text-align:center;border:1px dashed var(--line);border-radius:14px}
+.note{background:#101a27;border:1px solid var(--line);border-radius:14px;padding:15px;color:var(--muted);font-size:12px;margin:0 0 40px}.note strong{color:#e5edf8}
+footer{border-top:1px solid var(--line);padding:24px 0 35px;color:var(--muted);font-size:12px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{display:none}.hero{padding-top:42px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.art{height:160px}.hero h1{font-size:36px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">PG</span><span>PAKAR GAMES HD<br><small>GAME CENTER</small></span></a>
+  <nav class="navlinks"><a href="#katalog">Katalog Game</a><a href="#tentang">Tentang</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+  <div class="eyebrow">ANDROID • EMULATOR</div>
+  <h1>Temukan game favoritmu.</h1>
+  <p>Katalog game pilihan PAKAR GAMES HD. Temukan game Android dan game emulator dalam dua room khusus.</p>
+  <div class="hero-actions"><a class="btn primary" href="#katalog">Jelajahi Game</a><a class="btn" href="#tentang">Tentang Website</a></div>
+</section>
+<section id="katalog">
+  <div class="section-head"><div><h2>Katalog Game</h2><p>Pilih kategori atau cari judul game.</p></div></div>
+  <div class="searchbar"><input id="search" type="search" placeholder="Cari nama game..." aria-label="Cari nama game"></div>
+  <div class="filters" id="filters">
+    <button class="filter active" data-filter="Semua">Semua</button>
+    <button class="filter" data-filter="Room Android">Room Android</button>
+    <button class="filter" data-filter="Room Emulator">Room Emulator</button>
+  </div>
+  <div class="grid" id="games"></div>
+  <div class="empty" id="empty">Game tidak ditemukan. Coba kata kunci lain.</div>
+</section>
+<section id="tentang" class="note"><strong>Informasi:</strong> Website ini adalah katalog. Tombol “Lihat instalasi” dapat diarahkan ke Google Play, situs penerbit, atau halaman unduhan yang memang memiliki izin. Jangan unggah atau bagikan APK/game berhak cipta tanpa izin. Periksa keamanan file sebelum memasangnya.</section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> PAKAR GAMES HD. Dibuat untuk komunitas gaming.</div></footer>
+<script>
+// TAMBAH GAME: salin satu objek contoh di bawah.
+// Gunakan category: "Room Android" atau "Room Emulator".
+const games = [
+ {title:"Contoh Game Android",category:"Room Android",size:"Ukuran file",desc:"Ganti bagian ini dengan deskripsi singkat game Android.",link:"https://play.google.com/store"},
+ {title:"Contoh Game Emulator",category:"Room Emulator",size:"Ukuran file",desc:"Tambahkan nama game, jenis emulator, dan informasi performanya.",link:"https://www.ppsspp.org/"}
+];
+let active="Semua";
+const gamesEl=document.getElementById("games"), emptyEl=document.getElementById("empty");
+function render(){
+ const q=document.getElementById("search").value.toLowerCase().trim();
+ const filtered=games.filter(g=>(active==="Semua"||g.category===active||g.title.toLowerCase().includes(active.toLowerCase()))&&(`${g.title} ${g.category} ${g.desc}`).toLowerCase().includes(q));
+ gamesEl.innerHTML=filtered.map(g=>`<article class="card"><div class="art"><span>${escapeHTML(g.category.toUpperCase())}</span></div><div class="cardbody"><h3>${escapeHTML(g.title)}</h3><div class="meta">${escapeHTML(g.size)} · ${escapeHTML(g.category)}</div><p class="desc">${escapeHTML(g.desc)}</p><div class="cardfoot"><span class="tag">${escapeHTML(g.category.replace("Room ",""))}</span><a class="install" href="${safeURL(g.link)}" target="_blank" rel="noopener">Lihat instalasi ↗</a></div></div></article>`).join("");
+ emptyEl.style.display=filtered.length?"none":"block";
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function safeURL(s){try{const u=new URL(s);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-filter]");if(!b)return;active=b.dataset.filter;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));render();});
+document.getElementById("year").textContent=new Date().getFullYear();render();
+</script>
+</body></html>
