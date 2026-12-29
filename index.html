@@ -83,7 +83,7 @@ function escapeHTML(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;",
 function render(){
 const q=document.getElementById("search").value.toLowerCase().trim();
 const filtered=games.filter(g=>(active==="Semua"||g.category===active)&&(g.title+" "+g.desc).toLowerCase().includes(q));
-gamesEl.innerHTML=filtered.map(g=>`<article class="card"><img src="${safeURL(g.image)}" alt="${escapeHTML(g.title)}" loading="lazy"><div class="card-body"><span class="tag">${escapeHTML(g.category)}</span><h3>${escapeHTML(g.title)}</h3><p>${escapeHTML(g.desc)}</p><div class="size">Ukuran: ${escapeHTML(g.size)}</div><a class="download" href="${safeURL(g.link)}" target="_blank" rel="noopener">DOWNLOAD GAME</a></div></article>`).join("");
+gamesEl.innerHTML=filtered.map(g=>`<article class="card"><img src="${safeURL(g.image)}" alt="${escapeHTML(g.title)}" loading="lazy"><div class="card-body"><span class="tag">${escapeHTML(g.category)}</span><h3>${escapeHTML(g.title)}</h3><p>${escapeHTML(g.desc)}</p><div class="size">Ukuran: ${escapeHTML(g.size)}</div><a class="download" href="${safeURL(g.link)}" target="_blank" rel="noopener">DOWNLOAD GAME</a>${g.saveLink ? `<a class="download" href="${safeURL(g.saveLink)}" target="_blank" rel="noopener" style="margin-top:8px;background:#34445c">DOWNLOAD SAVE DATA</a>` : ""}</div></article>`).join("");
 emptyEl.style.display=filtered.length?"none":"block";
 }
 document.getElementById("search").addEventListener("input",render);
